@@ -5,7 +5,7 @@ N3 Rules can be used to reduce the set of statements in a Graph to the smallest 
 ### `G1` data file
 ```
 @prefix : <http://example.org/test#>.
-@prefix fam: <http://example.org/fam#>.
+@prefix fam: <http://example.org/family#>.
 
 :nathan fam:mother :hazel .
 :hazel fam:sister :alice .
@@ -28,8 +28,7 @@ fam:brother rdfs:subPropertyOf fam:sibling .
 
 ### simple rules
 ```
-@prefix : <http://example.org/test#>.
-@prefix fam: <http://example.org/fam#>.
+@prefix fam: <http://example.org/family#>.
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
 
 { ?p1 rdfs:subPropertyOf ?p2 . ?s ?p1 ?o } => { ?s ?p2 ?o } .
